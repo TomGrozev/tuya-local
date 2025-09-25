@@ -1,9 +1,9 @@
 name: Thermostat
 legacy_type: inkbird_thermostat
 products:
-  - id: wynvjn0ztufzrd0p
+  - id: ziqtatr15jcbblem
     manufacturer: Inkbird
-    model: ITC-306A V3.0
+    model: ITC-306A V4.0
 entities:
   - entity: climate
     translation_only_key: thermo_switch
@@ -272,3 +272,4 @@ entities:
       - id: 119
         type: boolean
         name: sensor
+
